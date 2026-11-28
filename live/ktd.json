@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:00:00+01:00",
+  "stand": "2026-11-28T14:01:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -17,7 +17,18 @@
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
       {
-        "zeit": "14:00",
+        "zeit": "13:56",
+        "titel": "DTL-Präsident grüßt das Publikum",
+        "foto": {
+          "src": "fotos/2026-11-28-1356.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Der Präsident der Deutschen Turnliga steht im dunklen Anzug mit Mikrofon auf der Wettkampffläche und spricht zum Publikum",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
+      {
+        "zeit": "13:54",
         "titel": "Das Finale im Livestream",
         "text": "Sporteurope.TV überträgt das DTL-Finale der Frauen aus Heidelberg.",
         "link": "https://sporteurope.tv/deutsche-turnliga/2026-turnen-frauen-dtl-finale-heidelberg",
