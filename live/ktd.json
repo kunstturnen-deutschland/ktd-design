@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:41:00+01:00",
+  "stand": "2026-11-28T16:43:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -13,6 +13,17 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:42",
+        "titel": "Der Pokal wartet auf den MTV Stuttgart",
+        "foto": {
+          "src": "fotos/2026-11-28-1642.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Der Meisterpokal der Deutschen Turnliga steht auf einem weißen Sockel vor der Bodenfläche",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "16:40",
         "titel": "MTV Stuttgart ist Deutscher Meister",
