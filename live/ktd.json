@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:41:00+01:00",
+  "stand": "2026-11-28T15:48:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:47",
+        "titel": "Crystelle Lake bringt Stuttgart auf 21:23 heran",
+        "text": "Großes Finale, Schwebebalken: Crystelle Lake gewinnt das zweite Duell mit 12,650 zu 11,650 gegen Luna Zimmermann und holt vier Scorepunkte für den MTV Stuttgart. Kleines Finale, Sprung: Der TuS Chemnitz-Altendorf führt 25:6, im dritten Duell turnt Claudine Soliman für die TG Karlsruhe-Söllingen.",
+        "foto": {
+          "src": "fotos/2026-11-28-1547.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 21:23, im zweiten Duell am Schwebebalken 12,650 für Crystelle Jade Lake und 11,650 für Luna Zimmermann; kleines Finale 25:6, drittes Duell am Sprung mit Claudine Soliman",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:40",
         "titel": "Mannheim zieht am Balken auf 23:17 davon",
