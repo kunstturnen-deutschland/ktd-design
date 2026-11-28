@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:18:00+01:00",
+  "stand": "2026-11-28T15:25:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:24",
+        "titel": "Mannheim übernimmt die Führung: 18:13",
+        "text": "Großes Finale, Stufenbarren: Das dritte Duell, in dem Marlene Gotthardt ihre Übung abbrechen musste, bringt der TG Mannheim zehn Scorepunkte. Im vierten Duell turnen Crystelle Lake für den MTV Stuttgart und Lana Pauline Pondart für Mannheim. Kleines Finale, Boden: Der TuS Chemnitz-Altendorf führt 20:6. Das vierte Duell zwischen Lea Marie Quaas (12,600) und Juliette Emma Certain (12,500) bleibt ohne Scorepunkte.",
+        "foto": {
+          "src": "fotos/2026-11-28-1524.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 13:18, viertes Duell am Stufenbarren Crystelle Jade Lake gegen Lana Pauline Pondart; Chemnitz-Altendorf gegen Karlsruhe-Söllingen 20:6, im vierten Duell am Boden 12,600 für Lea Marie Quaas und 12,500 für Juliette Emma Certain",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:17",
         "titel": "Marlene Gotthardt bricht Barrenübung verletzt ab",
