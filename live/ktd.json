@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:33:00+01:00",
+  "stand": "2026-11-28T14:39:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "14:38",
+        "titel": "Stuttgart baut die Führung auf 8:1 aus",
+        "text": "Am Sprung gewinnt Marlene Gotthardt das dritte Duell mit 13,050 zu 11,850 gegen Janoah Müller und holt vier Scorepunkte für den MTV Stuttgart. Das kleine Finale steht am Schwebebalken 5:5.",
+        "foto": {
+          "src": "fotos/2026-11-28-1438.jpg",
+          "w": 1026,
+          "h": 642,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 8:1, im dritten Duell 13,050 für Marlene Gotthardt und 11,850 für Janoah Müller; kleines Finale Chemnitz-Altendorf gegen Karlsruhe-Söllingen 5:5",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "14:30",
         "titel": "Karlsruhe-Söllingen geht im kleinen Finale 5:4 in Führung",
