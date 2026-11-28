@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:26:00+01:00",
+  "stand": "2026-11-28T16:34:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:33",
+        "titel": "Mannheim verkürzt auf 26:33, ein Duell entscheidet den Titel",
+        "text": "Großes Finale, Boden: Luna Zimmermann gewinnt das dritte Duell mit 12,650 zu 12,100 gegen Maha Feniuk und holt drei Scorepunkte für die TG Mannheim. Der MTV Stuttgart geht mit sieben Punkten Vorsprung in das letzte Duell. Kleines Finale, Stufenbarren: Beim Stand von 32:9 für den TuS Chemnitz-Altendorf turnt im letzten Duell Karina Schönmaier.",
+        "foto": {
+          "src": "fotos/2026-11-28-1633.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 33:26, im dritten Duell am Boden 12,100 für Maha Feniuk und 12,650 für Luna Zimmermann; kleines Finale 32:9, viertes Duell am Stufenbarren mit Karina Schönmaier",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "16:25",
         "titel": "Stuttgart führt 33:23, noch zwei Duelle am Boden",
