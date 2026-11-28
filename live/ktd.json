@@ -1,21 +1,30 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:34:00+01:00",
+  "stand": "2026-11-28T16:41:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
-    "marke": "HEUTE:",
-    "text": "Bundesliga-Finale der Frauen in Heidelberg – Beginn {zeit} – Livestream",
-    "zaehler": "2026-11-28T14:00:00+01:00",
-    "danach": "Das Bundesliga-Finale der Frauen in Heidelberg läuft – Livestream",
-    "link": "https://sporteurope.tv/deutsche-turnliga/2026-turnen-frauen-dtl-finale-heidelberg",
-    "bis": "2026-11-28T17:00:00+01:00",
-    "unterstrichen": "Livestream"
+    "marke": "EILMELDUNG:",
+    "text": "MTV STUTTGART ist Deutscher Meister – 35:26 im Großen Finale gegen TG MANNHEIM",
+    "link": "/wettkampf/dtl-finale-2026",
+    "bis": "2026-11-29T23:59:00+01:00"
   },
   "fotos": [],
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:40",
+        "titel": "MTV Stuttgart ist Deutscher Meister",
+        "text": "Der MTV Stuttgart gewinnt das große Finale 35:26 gegen die TG Mannheim. Im letzten Bodenduell setzt sich Mia Frick mit 10,700 zu 10,450 durch und holt die letzten zwei Scorepunkte. Platz drei geht an den TuS Chemnitz-Altendorf, der das kleine Finale 37:9 gegen die TG Karlsruhe-Söllingen gewinnt. Karina Schönmaier entscheidet das letzte Barrenduell mit 13,150 zu 11,000 für sich.",
+        "foto": {
+          "src": "fotos/2026-11-28-1640.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel mit dem Endstand: Stuttgart gegen Mannheim 35:26, im letzten Duell am Boden 10,700 für Mia Frick und 10,450 für Leni Nasswetter; kleines Finale Chemnitz-Altendorf gegen Karlsruhe-Söllingen 37:9",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "16:33",
         "titel": "Mannheim verkürzt auf 26:33, ein Duell entscheidet den Titel",
