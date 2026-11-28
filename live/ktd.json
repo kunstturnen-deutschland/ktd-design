@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T09:55:00+01:00",
+  "stand": "2026-11-28T10:12:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -11,5 +11,35 @@
     "link": "/wettkampf/dtl-finale-2026",
     "bis": "2026-11-28T17:00:00+01:00"
   },
-  "fotos": []
+  "fotos": [],
+  "ticker": {
+    "titel": "DTL-Finale Heidelberg live",
+    "meldungen": [
+      {
+        "zeit": "10:12",
+        "text": "Probe: So steht ein Foto mit Bildunterschrift im Ticker.",
+        "foto": {
+          "src": "fotos/2026-11-28-probe-01.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Eine Turnerin im pinkfarbenen Turnanzug steht mit ihrem Trainer am Magnesiabecken, dahinter Schwebebalken und volle Ränge",
+          "credit": "Lisa Grekan"
+        }
+      },
+      {
+        "zeit": "10:10",
+        "text": "Probe: Eine Meldung ohne Foto. Sie wandert nach unten, sobald die nächste kommt."
+      },
+      {
+        "zeit": "10:08",
+        "foto": {
+          "src": "fotos/2026-11-28-probe-01.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Eine Turnerin im pinkfarbenen Turnanzug steht mit ihrem Trainer am Magnesiabecken, dahinter Schwebebalken und volle Ränge",
+          "credit": "Lisa Grekan"
+        }
+      }
+    ]
+  }
 }
