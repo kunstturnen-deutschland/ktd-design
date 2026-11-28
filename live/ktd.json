@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:47:00+01:00",
+  "stand": "2026-11-28T16:48:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -13,6 +13,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:47",
+        "titel": "Platz zwei für die TG Mannheim",
+        "text": "Die Turnerinnen der TG Mannheim stehen als Vizemeisterinnen auf dem Podest.",
+        "foto": {
+          "src": "fotos/2026-11-28-1647.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Die Turnerinnen der TG Mannheim in dunkelblau-pinken Turnanzügen stehen bei der Siegerehrung eng beieinander auf dem Podest",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "16:46",
         "titel": "Platz drei für den TuS Chemnitz-Altendorf",
