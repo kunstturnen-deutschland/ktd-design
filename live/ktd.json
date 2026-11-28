@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:55:00+01:00",
+  "stand": "2026-11-28T15:58:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,11 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:57",
+        "titel": "Karina Schönmaier zeigt den schwierigsten Sprung des Tages",
+        "text": "Vize-Europameisterin Karina Schönmaier springt für den TuS Chemnitz-Altendorf die Doppelschraube, den schwierigsten Sprung des Tages."
+      },
       {
         "zeit": "15:54",
         "titel": "Stuttgart dreht das große Finale: 24:23",
