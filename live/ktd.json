@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T10:17:00+01:00",
+  "stand": "2026-11-28T10:28:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -14,18 +14,6 @@
   "fotos": [],
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
-    "meldungen": [
-      {
-        "zeit": "10:14",
-        "text": "Archivbild",
-        "foto": {
-          "src": "fotos/2026-11-28-1014.jpg",
-          "w": 2000,
-          "h": 1333,
-          "alt": "Eine Turnerin im pinkfarbenen Turnanzug applaudiert lächelnd, an den Händen trägt sie Riemchen",
-          "credit": "IMAGO"
-        }
-      }
-    ]
+    "meldungen": []
   }
 }
