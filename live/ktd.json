@@ -1,15 +1,16 @@
 {
   "v": 1,
-  "stand": "2026-11-28T13:52:00+01:00",
+  "stand": "2026-11-28T13:54:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
     "marke": "HEUTE:",
-    "text": "Bundesliga-Finale der Frauen in Heidelberg – Beginn {zeit}, live auf Sporteurope.TV",
+    "text": "Bundesliga-Finale der Frauen in Heidelberg – Beginn {zeit} – Livestream",
     "zaehler": "2026-11-28T14:00:00+01:00",
-    "danach": "Das Bundesliga-Finale der Frauen in Heidelberg läuft – live auf Sporteurope.TV",
+    "danach": "Das Bundesliga-Finale der Frauen in Heidelberg läuft – Livestream",
     "link": "https://sporteurope.tv/deutsche-turnliga/2026-turnen-frauen-dtl-finale-heidelberg",
-    "bis": "2026-11-28T17:00:00+01:00"
+    "bis": "2026-11-28T17:00:00+01:00",
+    "unterstrichen": "Livestream"
   },
   "fotos": [],
   "ticker": {
