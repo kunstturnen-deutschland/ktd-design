@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:00:00+01:00",
+  "stand": "2026-11-28T16:03:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:02",
+        "titel": "Letzte Rotation: Stuttgart führt 29:23, Chemnitz 29:9",
+        "text": "Großes Finale: Helen Kevric gewinnt das letzte Balkenduell mit 13,700 zu 11,500 gegen Lana Pauline Pondart, die ein Zehntel Abzug hinnehmen muss, und holt fünf Scorepunkte. Der MTV Stuttgart geht mit 29:23 gegen die TG Mannheim an den Boden. Kleines Finale: Der TuS Chemnitz-Altendorf führt vor dem Stufenbarren 29:9 gegen die TG Karlsruhe-Söllingen.",
+        "foto": {
+          "src": "fotos/2026-11-28-1602.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 29:23, im vierten Duell am Schwebebalken 13,700 für Helen Kevric und 11,500 für Lana Pauline Pondart; kleines Finale Chemnitz-Altendorf gegen Karlsruhe-Söllingen 29:9 vor dem Stufenbarren",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:57",
         "titel": "Karina Schönmaier zeigt den schwierigsten Sprung des Tages",
