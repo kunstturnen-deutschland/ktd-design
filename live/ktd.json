@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:10:00+01:00",
+  "stand": "2026-11-28T15:18:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,11 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:17",
+        "titel": "Marlene Gotthardt bricht Barrenübung verletzt ab",
+        "text": "Marlene Gotthardt vom MTV Stuttgart musste ihre Übung am Stufenbarren verletzt abbrechen. Wir wünschen gute Besserung."
+      },
       {
         "zeit": "15:09",
         "titel": "Helen Kevric zeigt fast ihre WM-Silber-Übung",
