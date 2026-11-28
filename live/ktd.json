@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:27:00+01:00",
+  "stand": "2026-11-28T15:32:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:31",
+        "titel": "Qingwei Chen, das Auge des deutschen Kunstturnens",
+        "text": "Seit Jahrzehnten fotografiert Qingwei Chen das deutsche Kunstturnen. Auch heute ist er in Heidelberg im Einsatz.",
+        "foto": {
+          "src": "fotos/2026-11-28-1531.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Fotograf Qingwei Chen sitzt mit Kamera und Teleobjektiv am Rand der Bodenfläche und beobachtet den Wettkampf",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:26",
         "titel": "Halbzeit: Mannheim führt 18:17, Chemnitz 20:6",
