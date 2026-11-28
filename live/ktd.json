@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:07:00+01:00",
+  "stand": "2026-11-28T15:09:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:08",
+        "titel": "Helen Kevric turnt 14,550 am Stufenbarren, Stuttgart führt 13:8",
+        "text": "Helen Kevric gewinnt das zweite Barrenduell mit 14,550 zu 11,300 gegen Luna Zimmermann und holt fünf Scorepunkte für den MTV Stuttgart. Im kleinen Finale steht es am Boden 15:6 für den TuS Chemnitz-Altendorf, als Nächste turnt Karina Schönmaier.",
+        "foto": {
+          "src": "fotos/2026-11-28-1508.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 13:8, im zweiten Duell am Stufenbarren 14,550 für Helen Kevric und 11,300 für Luna Zimmermann; kleines Finale 15:6, drittes Duell am Boden mit Karina Schönmaier",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:06",
         "titel": "Mannheim gleicht aus: 8:8 vor Kevric gegen Zimmermann",
