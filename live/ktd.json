@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:09:00+01:00",
+  "stand": "2026-11-28T15:10:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:09",
+        "titel": "Helen Kevric zeigt fast ihre WM-Silber-Übung",
+        "text": "Am Stufenbarren turnt Helen Kevric eine fast identische Übung wie die, mit der sie Vizeweltmeisterin geworden ist: 14,550 Punkte bei einem D-Wert von 6,2.",
+        "foto": {
+          "src": "fotos/2026-11-28-1509.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Helen Kevric im Flug hoch über dem oberen Holm des Stufenbarrens, darunter schauen Trainer und Mannschaften zu",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:08",
         "titel": "Helen Kevric turnt 14,550 am Stufenbarren, Stuttgart führt 13:8",
