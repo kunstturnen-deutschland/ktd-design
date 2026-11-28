@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:48:00+01:00",
+  "stand": "2026-11-28T15:53:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:52",
+        "titel": "Claudine Soliman verkürzt für Karlsruhe auf 9:25",
+        "text": "Kleines Finale, Sprung: Claudine Soliman gewinnt das dritte Duell mit 12,600 zu 11,750 gegen Svenja Egli, trotz eines Zehntels Strafabzug, und holt drei Scorepunkte für die TG Karlsruhe-Söllingen. Großes Finale, Schwebebalken: Beim Stand von 23:21 für die TG Mannheim turnen im dritten Duell Madita Mayr und Anna Alekseeva.",
+        "foto": {
+          "src": "fotos/2026-11-28-1552.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 21:23, drittes Duell am Schwebebalken Madita Mayr gegen Anna Alekseeva; kleines Finale 25:9, im dritten Duell am Sprung 11,750 für Svenja Egli und 12,600 für Claudine Soliman",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:47",
         "titel": "Crystelle Lake bringt Stuttgart auf 21:23 heran",
