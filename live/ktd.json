@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:23:00+01:00",
+  "stand": "2026-11-28T14:31:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "14:30",
+        "titel": "Karlsruhe-Söllingen geht im kleinen Finale 5:4 in Führung",
+        "text": "Claudine Soliman gewinnt das zweite Duell mit 11,900 zu 8,150 gegen Yuna Uljee und holt fünf Scorepunkte für die TG Karlsruhe-Söllingen. Im großen Finale führt der MTV Stuttgart 4:1 gegen die TG Mannheim.",
+        "foto": {
+          "src": "fotos/2026-11-28-1430.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "Anzeigetafel: Großes Finale Stuttgart gegen Mannheim 4:1, kleines Finale Chemnitz-Altendorf gegen Karlsruhe-Söllingen 4:5; im zweiten Duell 8,150 für Yuna Uljee und 11,900 für Claudine Soliman",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "14:22",
         "titel": "Stuttgart und Chemnitz holen vier Punkte",
