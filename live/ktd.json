@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:01:00+01:00",
+  "stand": "2026-11-28T15:02:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -19,7 +19,14 @@
       {
         "zeit": "15:00",
         "titel": "Anna-Lena König ist zurück",
-        "text": "Nach langer Verletzung steht Anna-Lena König wieder auf den Matten, die die Welt bedeuten."
+        "text": "Nach langer Verletzung steht Anna-Lena König wieder auf den Matten, die die Welt bedeuten.",
+        "foto": {
+          "src": "fotos/2026-11-28-1500.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anna-Lena König im orangefarbenen Turnanzug bei ihrer Bodenübung im SNP dome",
+          "credit": "Kunstturnen Deutschland"
+        }
       },
       {
         "zeit": "14:46",
