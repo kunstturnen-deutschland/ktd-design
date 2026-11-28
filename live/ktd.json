@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:46:00+01:00",
+  "stand": "2026-11-28T15:01:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,13 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:00",
+        "titel": "Anna-Lena König ist zurück",
+        "text": "Nach langer Verletzung steht Anna-Lena König wieder auf den Matten, die die Welt bedeuten.",
+        "link": "/turnerin/anna-lena-koenig",
+        "linkText": "Porträt Anna-Lena König"
+      },
       {
         "zeit": "14:46",
         "titel": "Gerätewechsel: Stufenbarren und Boden",
