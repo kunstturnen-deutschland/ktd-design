@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:43:00+01:00",
+  "stand": "2026-11-28T16:47:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -13,6 +13,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:46",
+        "titel": "Platz drei für den TuS Chemnitz-Altendorf",
+        "text": "Siegerehrung in Heidelberg: Die Turnerinnen des TuS Chemnitz-Altendorf steigen als Dritte aufs Podest.",
+        "foto": {
+          "src": "fotos/2026-11-28-1646.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Sechs Turnerinnen des TuS Chemnitz-Altendorf in schwarz-grünen Turnanzügen steigen bei der Siegerehrung gemeinsam auf das Podest, daneben zwei Turnerinnen in Orange",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "16:42",
         "titel": "Der Pokal wartet auf den MTV Stuttgart",
