@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:01:00+01:00",
+  "stand": "2026-11-28T14:23:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "14:22",
+        "titel": "Stuttgart und Chemnitz holen vier Punkte",
+        "text": "Großes Finale: MTV Stuttgart führt 4:0 gegen die TG Mannheim. Madita Mayr gewinnt das erste Duell mit 13,350 zu 12,050. Kleines Finale: TuS Chemnitz-Altendorf führt 4:0 gegen Karlsruhe-Söllingen.",
+        "foto": {
+          "src": "fotos/2026-11-28-1422.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel in der Halle: Stuttgart gegen Mannheim 4:0, Chemnitz-Altendorf gegen Karlsruhe-Söllingen 4:0; im ersten Duell 13,350 für Madita Mayr und 12,050 für Leni Nasswetter",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "13:56",
         "titel": "DTL-Präsident grüßt das Publikum",
