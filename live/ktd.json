@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T16:48:00+01:00",
+  "stand": "2026-11-28T16:51:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -13,6 +13,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "16:50",
+        "titel": "Der MTV Stuttgart stemmt den Meisterpokal",
+        "text": "Ganz oben auf dem Podest: Die Turnerinnen des MTV Stuttgart feiern den deutschen Mannschaftstitel, daneben die TG Mannheim und der TuS Chemnitz-Altendorf.",
+        "foto": {
+          "src": "fotos/2026-11-28-1650.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Siegerehrung: Die Turnerinnen des MTV Stuttgart stehen mit Goldmedaillen in der Mitte des Podests und heben gemeinsam den Meisterpokal, links die TG Mannheim, rechts der TuS Chemnitz-Altendorf",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "16:47",
         "titel": "Platz zwei für die TG Mannheim",
