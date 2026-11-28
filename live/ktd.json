@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:53:00+01:00",
+  "stand": "2026-11-28T15:55:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -17,9 +17,21 @@
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
       {
+        "zeit": "15:54",
+        "titel": "Stuttgart dreht das große Finale: 24:23",
+        "text": "Großes Finale, Schwebebalken: Madita Mayr gewinnt das dritte Duell mit 12,200 zu 11,450 gegen Anna Alekseeva, trotz eines Zehntels Abzug, und holt drei Scorepunkte. Damit führt der MTV Stuttgart 24:23 gegen die TG Mannheim. Kleines Finale, Sprung: Beim Stand von 25:9 für den TuS Chemnitz-Altendorf turnt im vierten Duell Juliette Emma Certain.",
+        "foto": {
+          "src": "fotos/2026-11-28-1554.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 24:23, im dritten Duell am Schwebebalken 12,200 für Madita Mayr und 11,450 für Anna Alekseeva; kleines Finale 25:9, viertes Duell am Sprung mit Juliette Emma Certain",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
+      {
         "zeit": "15:52",
         "titel": "Claudine Soliman verkürzt für Karlsruhe auf 9:25",
-        "text": "Kleines Finale, Sprung: Claudine Soliman gewinnt das dritte Duell mit 12,600 zu 11,750 gegen Svenja Egli, trotz eines Zehntels Strafabzug, und holt drei Scorepunkte für die TG Karlsruhe-Söllingen. Großes Finale, Schwebebalken: Beim Stand von 23:21 für die TG Mannheim turnen im dritten Duell Madita Mayr und Anna Alekseeva.",
+        "text": "Kleines Finale, Sprung: Claudine Soliman gewinnt das dritte Duell mit 12,600 zu 11,750 gegen Svenja Egli, trotz eines Zehntels Abzug, und holt drei Scorepunkte für die TG Karlsruhe-Söllingen. Großes Finale, Schwebebalken: Beim Stand von 23:21 für die TG Mannheim turnen im dritten Duell Madita Mayr und Anna Alekseeva.",
         "foto": {
           "src": "fotos/2026-11-28-1552.jpg",
           "w": 2000,
@@ -31,7 +43,7 @@
       {
         "zeit": "15:47",
         "titel": "Crystelle Lake bringt Stuttgart auf 21:23 heran",
-        "text": "Großes Finale, Schwebebalken: Crystelle Lake gewinnt das zweite Duell mit 12,650 zu 11,650 gegen Luna Zimmermann, die ein Zehntel Strafabzug hinnehmen muss, und holt vier Scorepunkte für den MTV Stuttgart. Kleines Finale, Sprung: Der TuS Chemnitz-Altendorf führt 25:6, im dritten Duell turnt Claudine Soliman für die TG Karlsruhe-Söllingen.",
+        "text": "Großes Finale, Schwebebalken: Crystelle Lake gewinnt das zweite Duell mit 12,650 zu 11,650 gegen Luna Zimmermann, die ein Zehntel Abzug hinnehmen muss, und holt vier Scorepunkte für den MTV Stuttgart. Kleines Finale, Sprung: Der TuS Chemnitz-Altendorf führt 25:6, im dritten Duell turnt Claudine Soliman für die TG Karlsruhe-Söllingen.",
         "foto": {
           "src": "fotos/2026-11-28-1547.jpg",
           "w": 2000,
