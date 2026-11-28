@@ -1,9 +1,15 @@
 {
   "v": 1,
-  "stand": "2026-11-28T09:42:00+01:00",
-  "titel": "Aus der Halle",
-  "eil": {"an": true, "text": "PROBE aus dem Chat – diese Zeile läuft nur in der Vorschau", "link": "/wettkampf/dtl-finale-2026", "bis": "2026-11-28T12:00:00+01:00"},
-  "fotos": [
-    {"src": "fotos/2026-11-28-probe-01.jpg", "w": 1500, "h": 2000, "alt": "Eine Turnerin im pinkfarbenen Turnanzug steht mit ihrem Trainer am Magnesiabecken, dahinter Schwebebalken und volle Ränge", "text": "", "credit": "Lisa Grekan"}
-  ]
+  "stand": "2026-11-28T09:55:00+01:00",
+  "titel": "",
+  "eil": {
+    "an": true,
+    "marke": "HEUTE:",
+    "text": "Bundesliga-Finale der Frauen in Heidelberg – Beginn {zeit}",
+    "zaehler": "2026-11-28T14:00:00+01:00",
+    "danach": "Das Bundesliga-Finale der Frauen in Heidelberg läuft",
+    "link": "/wettkampf/dtl-finale-2026",
+    "bis": "2026-11-28T17:00:00+01:00"
+  },
+  "fotos": []
 }
