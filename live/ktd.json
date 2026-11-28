@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:45:00+01:00",
+  "stand": "2026-11-28T14:46:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,11 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "14:46",
+        "titel": "Gerätewechsel: Stufenbarren und Boden",
+        "text": "Nach dem ersten Gerät führt der MTV Stuttgart im großen Finale 8:5 gegen die TG Mannheim, weiter geht es am Stufenbarren. Im kleinen Finale liegt der TuS Chemnitz-Altendorf 10:5 vor der TG Karlsruhe-Söllingen, beide turnen jetzt am Boden."
+      },
       {
         "zeit": "14:44",
         "titel": "Mannheim verkürzt auf 5:8, Chemnitz zieht auf 10:5 davon",
