@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T13:09:00+01:00",
+  "stand": "2026-11-28T13:37:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -15,6 +15,17 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "13:36",
+        "titel": "Letzte Abstimmungen der Karis",
+        "foto": {
+          "src": "fotos/2026-11-28-1336.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Kampfrichterinnen und ein Kampfrichter in dunkelblauen Blazern stehen hinter dem Kampfrichtertisch im Kreis und besprechen sich",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "13:08",
         "titel": "Die Ruhe vor dem Sturm",
