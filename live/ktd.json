@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T14:39:00+01:00",
+  "stand": "2026-11-28T14:45:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "14:44",
+        "titel": "Mannheim verkürzt auf 5:8, Chemnitz zieht auf 10:5 davon",
+        "text": "Großes Finale, Sprung: Luna Zimmermann gewinnt das vierte Duell mit 13,350 zu 12,100 gegen Maha Feniuk und holt vier Scorepunkte für die TG Mannheim. Kleines Finale, Schwebebalken: Mara Dietz setzt sich mit 11,800 zu 8,750 gegen Juliette Emma Certain durch, fünf Scorepunkte für den TuS Chemnitz-Altendorf.",
+        "foto": {
+          "src": "fotos/2026-11-28-1444.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 8:5, im vierten Duell 12,100 für Maha Feniuk und 13,350 für Luna Zimmermann; Chemnitz-Altendorf gegen Karlsruhe-Söllingen 10:5, im vierten Duell 11,800 für Mara Dietz und 8,750 für Juliette Emma Certain",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "14:38",
         "titel": "Stuttgart baut die Führung auf 8:1 aus",
