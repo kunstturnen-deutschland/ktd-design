@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:02:00+01:00",
+  "stand": "2026-11-28T15:07:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:06",
+        "titel": "Mannheim gleicht aus: 8:8 vor Kevric gegen Zimmermann",
+        "text": "Im großen Finale steht es am Stufenbarren 8:8. Im zweiten Duell treffen Helen Kevric für den MTV Stuttgart und Luna Zimmermann für die TG Mannheim aufeinander. Im kleinen Finale führt der TuS Chemnitz-Altendorf am Boden 15:6 gegen die TG Karlsruhe-Söllingen.",
+        "foto": {
+          "src": "fotos/2026-11-28-1506.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel: Stuttgart gegen Mannheim 8:8, zweites Duell am Stufenbarren Helen Kevric gegen Luna Zimmermann; kleines Finale Chemnitz-Altendorf gegen Karlsruhe-Söllingen 15:6",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:00",
         "titel": "Anna-Lena König ist zurück",
