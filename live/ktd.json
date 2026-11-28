@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T10:28:00+01:00",
+  "stand": "2026-11-28T13:09:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -14,6 +14,18 @@
   "fotos": [],
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
-    "meldungen": []
+    "meldungen": [
+      {
+        "zeit": "13:08",
+        "titel": "Die Ruhe vor dem Sturm",
+        "foto": {
+          "src": "fotos/2026-11-28-1308.jpg",
+          "w": 2000,
+          "h": 1125,
+          "alt": "Blick von der Tribüne in die Halle in Heidelberg: Turnerinnen turnen sich an Boden, Schwebebalken und Stufenbarren ein, die Ränge sind noch dünn besetzt",
+          "credit": "Lisa Grekan"
+        }
+      }
+    ]
   }
 }
