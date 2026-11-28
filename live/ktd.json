@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "2026-11-28T15:25:00+01:00",
+  "stand": "2026-11-28T15:27:00+01:00",
   "titel": "",
   "eil": {
     "an": true,
@@ -16,6 +16,18 @@
   "ticker": {
     "titel": "DTL-Finale – Liveticker",
     "meldungen": [
+      {
+        "zeit": "15:26",
+        "titel": "Halbzeit: Mannheim führt 18:17, Chemnitz 20:6",
+        "text": "Nach zwei von vier Geräten liegt die TG Mannheim im großen Finale mit 18:17 hauchdünn vor dem MTV Stuttgart. Im kleinen Finale führt der TuS Chemnitz-Altendorf 20:6 gegen die TG Karlsruhe-Söllingen. Weiter geht es im großen Finale am Schwebebalken, im kleinen Finale am Sprung.",
+        "foto": {
+          "src": "fotos/2026-11-28-1526.jpg",
+          "w": 2000,
+          "h": 1500,
+          "alt": "Anzeigetafel zur Halbzeit: Großes Finale Stuttgart gegen Mannheim 17:18, kleines Finale Chemnitz-Altendorf gegen Karlsruhe-Söllingen 20:6",
+          "credit": "Kunstturnen Deutschland"
+        }
+      },
       {
         "zeit": "15:24",
         "titel": "Mannheim übernimmt die Führung: 18:13",
